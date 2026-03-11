@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "Adaptation Pathways (Python HTTP)",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": ["-m", "http.server", "8080", "--directory", "/c/Users/mmsha/Downloads/adaptation-pathways"],
+      "port": 8080
+    }
+  ]
+}
