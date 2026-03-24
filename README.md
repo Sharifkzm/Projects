@@ -1,4 +1,4 @@
-Thank you for coming to my GitHub! In this repository you'll find a sample of my latest programming project. 
+Thank you for coming to my GitHub! In this repository you'll find a sample of my latest programming projects. 
 
 **Python**
 - Course: SIPA class, Text as Data (U6514) and Building AI Tools with Large Language Models (U6547)
